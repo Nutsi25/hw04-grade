@@ -41,6 +41,9 @@ function getMessage(grade) {
     case "F":
       message = "ვერ ჩააბარე";
       break;
+        default:
+    message = "უცნობი შეფასება.";
+    break;
   }
   return message;
 }
