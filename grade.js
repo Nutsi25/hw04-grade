@@ -11,9 +11,9 @@ if (score >= 91) {
 } else if (score >= 61) {
   grade = "D";
 } else if (score >= 51) {
-  grade = "F";
+  grade = "E";
 } else {
-  grade = "FX";
+  grade = "F";
 }
 
 const status = score >= 51 ? "passed" : "not passed";
